@@ -2,7 +2,12 @@
 
 ### Useful things, openly made.
 
-Openly Useful is an independent open-source collective building practical public tools, reusable infrastructure, and systems people can inspect, adapt, and improve.
+Openly Useful is an independent studio making thoughtful products and open-source tools. It is one brand with two public homes:
+
+- [OpenlyUseful.com](https://openlyuseful.com) is **Openly Useful Studio** — products, capabilities, partnerships, and experiments.
+- [OpenlyUseful.org](https://openlyuseful.org) is **Openly Useful Open Source** — public projects, documentation, contribution paths, policies, and the canonical publisher record.
+
+**Openly Useful LLC** is the planned legal entity. Its current status is **`formation-pending`**; it is not represented as formed, active, or the current operator. Publisher identity, contacts, policy URLs, and MCP namespaces are maintained in the [canonical publisher record](https://openlyuseful.org/publisher).
 
 We work by four simple principles:
 
@@ -13,11 +18,11 @@ We work by four simple principles:
 
 ## Projects
 
-- [Conductor Swarm](https://github.com/Openly-Useful/conductor-swarm) — model-agnostic orchestration for skills, models, agents, workflow recovery, and verified completion.
-- [openlyuseful.org](https://github.com/Openly-Useful/openlyuseful.org) — the collective’s public website.
+- [Conductor Swarm](https://github.com/Openly-Useful/agent-workflow-swarms) — model-agnostic orchestration for skills, models, agents, workflow recovery, and verified completion.
+- [openlyuseful.org](https://github.com/Openly-Useful/openlyuseful.org) — the two-domain public website, publisher record, and shared design system.
 - **CiteWire** — open knowledge infrastructure, in development.
 - **SportsMCP** — practical open interfaces for sports data and agent workflows, incubating.
 
 Use the work, question it, improve it, or bring a need worth solving.
 
-[openlyuseful.org](https://openlyuseful.org) · [hello@openlyuseful.org](mailto:hello@openlyuseful.org)
+[Studio](https://openlyuseful.com) · [Open Source](https://openlyuseful.org) · [Publisher](https://openlyuseful.org/publisher) · [Support](https://openlyuseful.org/support) · [Privacy](https://openlyuseful.org/legal/privacy) · [Terms](https://openlyuseful.org/legal/terms) · [Security](https://openlyuseful.org/security) · [hello@openlyuseful.org](mailto:hello@openlyuseful.org)
