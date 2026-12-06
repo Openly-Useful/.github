@@ -7,7 +7,7 @@ Openly Useful is an independent studio making thoughtful products and open-sourc
 - [OpenlyUseful.com](https://openlyuseful.com) is **Openly Useful Studio** — products, capabilities, partnerships, and experiments.
 - [OpenlyUseful.org](https://openlyuseful.org) is **Openly Useful Open Source** — public projects, documentation, contribution paths, policies, and the canonical publisher record.
 
-**Openly Useful LLC** is the planned legal entity. Its current status is **`formation-pending`**; it is not represented as formed, active, or the current operator. Publisher identity, contacts, policy URLs, and MCP namespaces are maintained in the [canonical publisher record](https://openlyuseful.org/publisher).
+**Openly Useful LLC** is the legal entity for Openly Useful. The [publisher record](https://openlyuseful.org/publisher) provides the company’s contact details, policies, and MCP namespaces.
 
 We work by four simple principles:
 
