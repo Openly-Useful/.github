@@ -18,6 +18,8 @@ We work by four simple principles:
 
 ## Projects
 
+[Explore our projects](https://github.com/Openly-Useful/.github/tree/main/initiatives)
+
 - [StatusGlance](https://github.com/Openly-Useful/project-status) — a visibility family with evidence-backed Readiness and low-overhead RunGlance activity views. Existing `project-status` and `runglance` integrations remain compatible.
 - [Conductor Swarm](https://github.com/Openly-Useful/agent-workflow-swarms) — model-agnostic orchestration for skills, models, agents, workflow recovery, and verified completion.
 - [openlyuseful.org](https://github.com/Openly-Useful/openlyuseful.org) — the two-domain public website, publisher record, and shared design system.
