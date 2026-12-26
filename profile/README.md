@@ -23,7 +23,7 @@ We work by four simple principles:
 - [StatusGlance](https://github.com/Openly-Useful/project-status) — a visibility family with evidence-backed Readiness and low-overhead RunGlance activity views. Existing `project-status` and `runglance` integrations remain compatible.
 - [Conductor Swarm](https://github.com/Openly-Useful/agent-workflow-swarms) — model-agnostic orchestration for skills, models, agents, workflow recovery, and verified completion.
 - [openlyuseful.org](https://github.com/Openly-Useful/openlyuseful.org) — the two-domain public website, publisher record, and shared design system.
-- **CiteWire** — open knowledge infrastructure, in development.
+- [CiteWire](https://citewire.org/) — the Community edition is live and [open source](https://github.com/Openly-Useful/citewire). It helps AI agents find news and research through MCP while preserving publisher credit and source links.
 - **SportsMCP** — practical open interfaces for sports data and agent workflows, incubating.
 
 Use the work, question it, improve it, or bring a need worth solving.
